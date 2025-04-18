@@ -1,0 +1,51 @@
+{
+    "menu": {
+        "item2": "Sobre mí",
+        "item3": "Habilidades",
+        "item4": "Formación",
+        "item5": "Proyectos",
+        "item6": "Contacto"
+    },
+
+    "home": {
+        "home_text-1": "Hola! Soy",
+        "home_text-3": "Desarrollador Full Stack",
+        "parrafo-info": "Desarrollador full stack con 5 años de experiencia en C#, SQL Server y DevExpress, y 2 años en Flutter. Apasionado por crear soluciones innovadoras y escalables que resuelvan problemas reales del negocio.",
+        "cv_button": "Descargar CV",
+        "contact_button": "Contacto"
+    },
+
+    "sobre-mi": {
+        "title": "Sobre mí",
+        "texto_sobreMi": "Desarrollador full stack con 5 años de experiencia en C#, SQL Server y DevExpress, y 2 años en Flutter. Apasionado por crear soluciones innovadoras y escalables que resuelvan problemas reales del negocio.<br><br>Mi experiencia me ha permitido desarrollar aplicaciones robustas tanto de escritorio como móviles, siempre enfocadas en la optimización de procesos y la creación de valor para los usuarios finales.<br><br>Soy una persona empática y entusiasta, con competencias enfocadas en el trabajo en equipo, comunicación asertiva, resolución de problemas, responsable y proactiva, me gusta aprender de los demás y superarme continuamente."
+    },
+
+    "habilidades": {
+        "title": "Habilidades"
+    },
+
+    "formacion": {
+        "title": "Formación",
+        "formacion1": "Licenciatura en Informática Administrativa",
+        "tiempo-formacion1": "2013 - 2018",
+        "formacion2": "Desarrollo de Aplicaciones con DevExpress",
+        "tiempo-formacion2": "2019 - 2019",
+        "formacion3": "Desarrollo de Aplicaciones Móviles con Flutter"
+    },
+
+    "proyectos": {
+        "title": "Proyectos",
+        "title-proyecto1": "Sistema Financiero Administrativo Técnico (FAT)",
+        "info-proyecto1": "Aplicación de escritorio para administrar compras, inventarios y gestión de empleados/proveedores. Incluye módulos de reportes y análisis de datos.",
+        "title-proyecto2": "App Móvil TOM",
+        "info-proyecto2": "Aplicación móvil para gestión de órdenes de trabajo en campo para empleados. Mejora la eficiencia operativa en terreno.",
+        "title-proyecto3": "Pase",
+        "info-proyecto3": "Aplicación para control de entrada y salida de vehículos con integración de cámara. Mejora la seguridad y el seguimiento de tráfico."
+    },
+
+    "contacto": {
+        "title": "Contacto",
+        "text": "Completa el siguiente formulario y me pondré en contacto contigo lo antes posible.",
+        "btn-enviar": "Enviar"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "menu": {
+        "item2": "About me",
+        "item3": "Skills",
+        "item4": "Education",
+        "item5": "Projects",
+        "item6": "Contact"
+    },
+
+    "home": {
+        "home_text-1": "Hi! I'm",
+        "home_text-3": "Full Stack Developer",
+        "parrafo-info": "Full stack developer with 5 years of experience in C#, SQL Server, and DevExpress, and 2 years in Flutter. Passionate about creating innovative and scalable solutions that solve real business problems.",
+        "cv_button": "Download CV",
+        "contact_button": "Contact"
+    },
+
+    "sobre-mi": {
+        "title": "About me",
+        "texto_sobreMi": "Full stack developer with 5 years of experience in C#, SQL Server, and DevExpress, and 2 years in Flutter. Passionate about creating innovative and scalable solutions that solve real business problems.<br><br>My experience has allowed me to develop robust applications for both desktop and mobile, always focused on process optimization and creating value for end users.<br><br>I am an empathetic and enthusiastic person, with skills focused on teamwork, assertive communication, problem solving, responsible and proactive, I like to learn from others and continuously improve myself."
+    },
+
+    "habilidades": {
+        "title": "Skills"
+    },
+
+    "formacion": {
+        "title": "Education",
+        "formacion1": "Bachelor's Degree in Administrative Informatics",
+        "tiempo-formacion1": "2013 - 2018",
+        "formacion2": "DevExpress Application Development",
+        "tiempo-formacion2": "2019 - 2019",
+        "formacion3": "Mobile Application Development with Flutter"
+    },
+
+    "proyectos": {
+        "title": "Projects",
+        "title-proyecto1": "Technical Administrative Financial System (FAT)",
+        "info-proyecto1": "Desktop application to manage purchases, inventories, and employee/supplier management. Includes reporting and data analysis modules.",
+        "title-proyecto2": "TOM Mobile App",
+        "info-proyecto2": "Mobile application for managing work orders in the field for employees. Improves operational efficiency in the field.",
+        "title-proyecto3": "Pase",
+        "info-proyecto3": "Application for controlling vehicle entry and exit with camera integration. Improves security and traffic monitoring."
+    },
+
+    "contacto": {
+        "title": "Contact",
+        "text": "Complete the following form and I will contact you as soon as possible.",
+        "btn-enviar": "Send"
+    }
+}
